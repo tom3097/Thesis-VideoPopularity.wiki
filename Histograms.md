@@ -1,6 +1,19 @@
 ### Facebook
 
-Videos published at: 2016-08
+Videos published at: 2016-06
+
 Total videos: 11800
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/fb_2016-06_11800_views.png|alt=fb_2016-06_11800]]
+
+Videos published at: 2016-07
+
+Total videos: 13338
+
+[[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/fb_2016-07_13338_views.png|alt=fb_2016-07_13338]]
+
+Videos published at: 2016-08
+
+Total videos: 13755
+
+[[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/fb_2016-08_13755_views.png|alt=fb_2016-08_13755]]
