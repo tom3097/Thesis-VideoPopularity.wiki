@@ -5,21 +5,21 @@ To calculate normalized points the following formula is used: `norm_points=log2(
 
 ### Facebook
 
-Videos published at: 2016-06
+Publication time: 2016-06
 
-Total videos: 11800
+Size of the set: 11800
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/fb_2016-06_11800_views.png|alt=fb_2016-06_11800]]
 
-Videos published at: 2016-07
+Publication time: 2016-07
 
-Total videos: 13338
+Size of the set: 13338
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/fb_2016-07_13338_views.png|alt=fb_2016-07_13338]]
 
-Videos published at: 2016-08
+Publication time: 2016-08
 
-Total videos: 13755
+Size of the set: 13755
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/fb_2016-08_13755_views.png|alt=fb_2016-08_13755]]
 
@@ -27,20 +27,20 @@ Total videos: 13755
 
 ### Dailymotion
 
-Videos published at: 2016-06
+Publication time: 2016-06
 
-Total videos: 21352
+Size of the set: 21352
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/dm_2016-06_21352_views.png|alt=dm_2016-06_21352]]
 
-Videos published at: 2016-07
+Publication time: 2016-07
 
-Total videos: 16427
+Size of the set: 16427
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/dm_2016-07_16427_views.png|alt=dm_2016-07_16427]]
 
-Videos published at: 2016-08
+Publication time: 2016-08
 
-Total videos: 13755
+Size of the set: 13755
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/dm_2016-08_17927_views.png|dm_2016-08_17927]]
