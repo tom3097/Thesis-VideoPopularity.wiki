@@ -25,6 +25,24 @@ Size of the set: 13755
 
 ### Youtube
 
+Publication time: 2016-06
+
+Size of the set: 21491
+
+[[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/yt_2016-06_21491_views.png|alt=yt_2016-06_21491]]
+
+Publication time: 2016-07
+
+Size of the set: 24489
+
+[[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/yt_2016-07_24489_views.png|alt=yt_2016-07_24489]]
+
+Publication time: 2016-08
+
+Size of the set: 30773
+
+[[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/yt_2016-08_30773_views.png|alt=yt_2016-08_30773]]
+
 ### Dailymotion
 
 Publication time: 2016-06
