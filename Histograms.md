@@ -63,6 +63,8 @@ Size of the set: 13755
 
 [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/dm_2016-08_17927_views.png|dm_2016-08_17927]]
 
+### Vimeo
+
 Publication time: 2015-09, 2015-10, 2015-11, 2015-12
 
 Size of the set: 4065
