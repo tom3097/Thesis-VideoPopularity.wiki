@@ -1,3 +1,8 @@
+This page shows histograms created from different sets of normalized points. For each video normalized points are calculated. Then those points are added to appropriate set, for instance to a set of Facebook videos published in 2016-07. Informations about the size of the set are also provided.
+
+To calculate normalized points I am using a formula: `norm_points = log2((video_views+1)/provider_followers)`
+
+
 ### Facebook
 
 Videos published at: 2016-06
