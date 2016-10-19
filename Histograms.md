@@ -38,4 +38,4 @@ Videos published at: 2016-08
 
 Total videos: 13755
 
-[[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/fb_2016-08_13755_views.png|fb_2016-08_13755]]
+[[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/GaussTest/results/dm_2016-08_17927_views.png|dm_2016-08_17927]]
