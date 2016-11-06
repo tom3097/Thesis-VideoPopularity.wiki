@@ -2,9 +2,9 @@
 
 For each Facebook video two thumbnails have been downloaded. Thumbnails with name "..._beginning.jpg" are generated from the beginning of the video and thumbnails with name "..._preferred.jpg" are preferred.
 
-Sample Facebook beginning thumbnail: ![https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/facebook/sample_beginning.jpg](facebook_sample_beginning.jpg)
+Sample Facebook beginning thumbnail: [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/facebook/sample_beginning.jpg|alt=facebook_sample_beginning.jpg]]
 
-Sample Facebook preferred thumbnail: ![https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/facebook/sample_preferred.jpg](facebook_sample_preferred.jpg)
+Sample Facebook preferred thumbnail: [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/facebook/sample_preferred.jpg|alt=facebook_sample_preferred.jpg]]
 
 File with logs: [facebook_logs.txt](https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/logs/facebook_log.txt)
 
