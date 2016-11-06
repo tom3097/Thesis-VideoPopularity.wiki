@@ -12,7 +12,7 @@ File with logs: [facebook_logs.txt](https://github.com/tom3097/Thesis-VideoPopul
 
 For each Youtube video one thumbnail has been downloaded.
 
-Sample Youtube thumbnail: ![https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/youtube/sample_thumbnail.jpg](youtube_sample_thumbnail.jpg)
+Sample Youtube thumbnail: [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/youtube/sample_thumbnail.jpg|alt=youtube_sample_thumbnail.jpg]]
 
 File with logs: [youtube_logs.txt](https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/logs/youtube_logs.txt)
 
@@ -20,9 +20,9 @@ File with logs: [youtube_logs.txt](https://github.com/tom3097/Thesis-VideoPopula
 
 For each Dailymotion video two thumbnails have been downloaded. Thumbnails with name "..._thumbnail.jpg" are just a normal thumbnails and thumbnails with name "..._filmstrip.jpg" are a collection of frames placed in one picture.
 
-Sample Dailymotion thumbnail: [dailymotion_sample_thumbnail.jpg](https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/dailymotion/sample_thumbnail.jpg)
+Sample Dailymotion thumbnail: [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/dailymotion/sample_thumbnail.jpg|alt=dailymotion_sample_thumbnail.jpg]]
 
-Sample Dailymotion filmstrip: ![https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/dailymotion/sample_filmstrip.jpg](dailymotion_sample_filmstrip.jpg)
+Sample Dailymotion filmstrip: [[https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/sample/dailymotion/sample_filmstrip.jpg|alt=dailymotion_sample_filmstrip.jpg]]
 
 File with logs: [dailymotion_logs.txt](https://github.com/tom3097/Thesis-VideoPopularity/blob/master/Thumbnails/logs/dailymotion_logs.txt)
 
